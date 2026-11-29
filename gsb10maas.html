@@ -443,7 +443,11 @@ body:has(.login-shell){padding:0;background:linear-gradient(145deg,#e8f0eb 0%,#f
 }
 
 
-.tax-bracket-control{max-width:260px;margin-top:4px;padding:9px 11px;background:#f7faf8;border:1px solid #e3ece5;border-radius:11px}\n.tax-bracket-control label{margin-top:0;font-size:10px}\n.tax-bracket-control select{margin-top:4px;padding:7px 9px;font-size:12px;border-radius:8px}\n#icerik[data-wizard-step]:not([data-wizard-step="0"]) .tax-bracket-control{display:none!important}\n/* KOOP-İŞ DİJİTAL - beş adımlı maaş hesaplama arayüzü */
+.tax-bracket-control{max-width:260px;margin-top:4px;padding:9px 11px;background:#f7faf8;border:1px solid #e3ece5;border-radius:11px}
+.tax-bracket-control label{margin-top:0;font-size:10px}
+.tax-bracket-control select{margin-top:4px;padding:7px 9px;font-size:12px;border-radius:8px}
+#icerik[data-wizard-step]:not([data-wizard-step="0"]) .tax-bracket-control,.salary-step:not(.is-active) .tax-bracket-control{display:none!important}
+/* KOOP-İŞ DİJİTAL - beş adımlı maaş hesaplama arayüzü */
 .salary-wizard{max-width:100%;margin:0 auto}
 .salary-step{display:none;animation:wizardIn .22s ease}
 .salary-step.is-active{display:block}
@@ -1211,8 +1215,10 @@ function yenidenHesapla(){
   steps.forEach(step=>panels.appendChild(step));
   const names=["TEMEL BİLGİLER","MESAİ VE EK GELİRLER","YARDIM VE TAZMİNATLAR","VERGİ VE ÖZEL DURUM BİLGİLERİ"];
   let current=0;
+  const taxBracketControl=root.querySelector(".tax-bracket-control");
   function render(){
    root.dataset.wizardStep=String(current);
+   if(taxBracketControl) taxBracketControl.style.display=current===0?"":"none";
    steps.forEach((step,i)=>{step.classList.toggle("is-active",i===current);step.setAttribute("aria-hidden",i===current?"false":"true");});
    wizard.querySelectorAll(".wizard-track span").forEach((bar,i)=>bar.classList.toggle("done",i<=current));
    wizard.querySelector("#wizardStepName").textContent=names[current];
