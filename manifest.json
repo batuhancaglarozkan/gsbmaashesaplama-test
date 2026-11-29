@@ -1,19 +1,21 @@
 {
-  "name": "GSB Maaş Robotu",
-  "short_name": "GSB Maaş",
-  "description": "GSB 10 Nolu İşkolu Maaş Hesaplama Robotu",
-  "start_url": "index.html",
+  "id": "./",
+  "name": "KOOP-İŞ DİJİTAL",
+  "short_name": "KOOP-İŞ",
+  "description": "KOOP-İŞ DİJİTAL - GSB 10 Nolu İşkolu dijital hizmet platformu",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#1f7a4f",
-  "theme_color": "#1f7a4f",
+  "background_color": "#ffffff",
+  "theme_color": "#174c3a",
   "icons": [
     {
-      "src": "https://i.ibb.co/Lhgbx9Ts/gsb-logo.png",
+      "src": "https://i.ibb.co/s9jZt21M/Koop-Logo-effaf-png.png?v=1",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "https://i.ibb.co/Lhgbx9Ts/gsb-logo.png",
+      "src": "https://i.ibb.co/s9jZt21M/Koop-Logo-effaf-png.png?v=1",
       "sizes": "512x512",
       "type": "image/png"
     }
