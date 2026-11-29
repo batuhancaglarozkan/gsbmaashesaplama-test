@@ -718,16 +718,16 @@ body:has(.login-shell){padding:0;background:linear-gradient(145deg,#e8f0eb 0%,#f
   <div class="section-title">🎁 4. BÖLÜM: YARDIM VE TAZMİNATLAR</div>
   <div class="grid-container">
     <div><label>🧸 Kreş Yardımı</label>
-      <select id="kres">
-        <option value="0">Yok</option>
+      <select id="kres" class="period-select" onchange="this.classList.add('field-selected')">
+        <option value="0">🧸 Kreş Yardımı Seçiniz</option>
         <option value="1777">1 Çocuk</option>
         <option value="3554">2 Çocuk</option>
         <option value="5331">3 Çocuk</option>
       </select>
     </div>
-    <div><label>👶 Doğum Yardımı</label><select id="dogum"><option value="0">Yok</option><option value="1453.30">Var</option></select></div>
-    <div><label>🕊️ Ölüm Yardımı</label><select id="olum"><option value="0">Yok</option><option value="7261.39">İşçinin Ölümü</option><option value="4380.39">Aileden Ölüm</option><option value="11617.26">İş Kazası</option></select></div>
-    <div><label>🏠 Doğal Afet Yardımı</label><select id="afet"><option value="0">Yok</option><option value="2488.15">Var</option></select></div>
+    <div><label>👶 Doğum Yardımı</label><select id="dogum" class="period-select" onchange="this.classList.add('field-selected')"><option value="0">👶 Doğum Yardımı Seçiniz</option><option value="1453.30">Var</option></select></div>
+    <div><label>🕊️ Ölüm Yardımı</label><select id="olum" class="period-select" onchange="this.classList.add('field-selected')"><option value="0">🕊️ Ölüm Yardımı Seçiniz</option><option value="7261.39">İşçinin Ölümü</option><option value="4380.39">Aileden Ölüm</option><option value="11617.26">İş Kazası</option></select></div>
+    <div><label>🏠 Doğal Afet Yardımı</label><select id="afet" class="period-select" onchange="this.classList.add('field-selected')"><option value="0">🏠 Doğal Afet Yardımı Seçiniz</option><option value="2488.15">Var</option></select></div>
   </div>
 
   <div class="section-title">🧾 5. BÖLÜM: VERGİ VE ÖZEL DURUM BİLGİLERİ</div>
