@@ -443,7 +443,7 @@ body:has(.login-shell){padding:0;background:linear-gradient(145deg,#e8f0eb 0%,#f
 }
 
 
-/* KOOP-İŞ DİJİTAL - beş adımlı maaş hesaplama arayüzü */
+.tax-bracket-control{max-width:260px;margin-top:4px;padding:9px 11px;background:#f7faf8;border:1px solid #e3ece5;border-radius:11px}\n.tax-bracket-control label{margin-top:0;font-size:10px}\n.tax-bracket-control select{margin-top:4px;padding:7px 9px;font-size:12px;border-radius:8px}\n#icerik[data-wizard-step]:not([data-wizard-step="0"]) .tax-bracket-control{display:none!important}\n/* KOOP-İŞ DİJİTAL - beş adımlı maaş hesaplama arayüzü */
 .salary-wizard{max-width:100%;margin:0 auto}
 .salary-step{display:none;animation:wizardIn .22s ease}
 .salary-step.is-active{display:block}
@@ -701,7 +701,7 @@ body:has(.login-shell){padding:0;background:linear-gradient(145deg,#e8f0eb 0%,#f
         <span class="sub-label">İkinci yemek ücreti normalde 8 saat çalışan ancak fazla mesai ile günlük çalışmasını 12 saate tamamlayanlara ödenmektedir.</span>
     </div>
   </div>
-    <div><label>📊 Gelir Vergisi Dilimi</label><select id="vergiOrani"><option value="0.71491" data-val="0.15">1. Dilim (%15)</option><option value="0.67241" data-val="0.20">2. Dilim (%20)</option><option value="0.61291" data-val="0.27">3. Dilim (%27)</option><option value="0.54491" data-val="0.35">4. Dilim (%35)</option></select><div class="fiili-help">ⓘ Vergi dilimi, seçtiğiniz maaş dönemine göre sistem tarafından otomatik belirlenir. İhtiyaç hâlinde bu seçimi manuel olarak değiştirebilirsiniz.</div></div>
+    <div class="tax-bracket-control"><label>📊 Gelir Vergisi Dilimi</label><select id="vergiOrani"><option value="0.71491" data-val="0.15">1. Dilim (%15)</option><option value="0.67241" data-val="0.20">2. Dilim (%20)</option><option value="0.61291" data-val="0.27">3. Dilim (%27)</option><option value="0.54491" data-val="0.35">4. Dilim (%35)</option></select><div class="fiili-help">ⓘ Vergi dilimi, seçtiğiniz maaş dönemine göre sistem tarafından otomatik belirlenir. İhtiyaç hâlinde bu seçimi manuel olarak değiştirebilirsiniz.</div></div>
 <div class="section-title">⏱️ 2. BÖLÜM: MESAİ VE EK GELİRLER</div>
   <div class="grid-container">
     <div id="fazlaMesaiDiv"><label>⏱️ Fazla Çalışma veya Akdi Tatil Çalışması Giriniz (Saat)</label><input type="number" id="fazla" value="0"></div>
