@@ -733,8 +733,8 @@ body:has(.login-shell){padding:0;background:linear-gradient(145deg,#e8f0eb 0%,#f
   <div class="section-title">🧾 5. BÖLÜM: VERGİ VE ÖZEL DURUM BİLGİLERİ</div>
   <div class="grid-container">
     <div><label class="red-label">♿ Engellilik İndirimi Seçiniz</label>
-      <select id="engelli" class="period-select">
-        <option value="0">Yok</option>
+      <select id="engelli" class="period-select" onchange="this.classList.add('field-selected')">
+        <option value="">♿ Engellilik İndirimi Seçiniz</option>
         <option value="12000">1. Derece</option>
         <option value="7000">2. Derece</option>
         <option value="3000">3. Derece</option>
