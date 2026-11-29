@@ -1216,6 +1216,7 @@ function yenidenHesapla(){
   const names=["TEMEL BİLGİLER","MESAİ VE EK GELİRLER","YARDIM VE TAZMİNATLAR","VERGİ VE ÖZEL DURUM BİLGİLERİ"];
   let current=0;
   const taxBracketControl=root.querySelector(".tax-bracket-control");
+  if(taxBracketControl) steps[0].querySelector(".grid-container").appendChild(taxBracketControl);
   function render(){
    root.dataset.wizardStep=String(current);
    if(taxBracketControl) taxBracketControl.style.display=current===0?"":"none";
