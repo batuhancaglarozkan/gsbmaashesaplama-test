@@ -717,7 +717,7 @@ body:has(.login-shell){padding:0;background:linear-gradient(145deg,#e8f0eb 0%,#f
 
   <div class="section-title">🎁 4. BÖLÜM: YARDIM VE TAZMİNATLAR</div>
   <div class="grid-container">
-    <div><label>🧸 Kreş Yardımı Ücreti (Net)</label>
+    <div><label>🧸 Kreş Yardımı</label>
       <select id="kres">
         <option value="0">Yok</option>
         <option value="1777">1 Çocuk</option>
@@ -725,15 +725,15 @@ body:has(.login-shell){padding:0;background:linear-gradient(145deg,#e8f0eb 0%,#f
         <option value="5331">3 Çocuk</option>
       </select>
     </div>
-    <div><label>👶 Doğum Yardımı</label><select id="dogum"><option value="0">Yok</option><option value="1453.30">Var (Brüt)</option></select></div>
+    <div><label>👶 Doğum Yardımı</label><select id="dogum"><option value="0">Yok</option><option value="1453.30">Var</option></select></div>
     <div><label>🕊️ Ölüm Yardımı</label><select id="olum"><option value="0">Yok</option><option value="7261.39">İşçinin Ölümü</option><option value="4380.39">Aileden Ölüm</option><option value="11617.26">İş Kazası</option></select></div>
-    <div><label>🏠 Doğal Afet Yardımı</label><select id="afet"><option value="0">Yok</option><option value="2488.15">Var (Brüt)</option></select></div>
+    <div><label>🏠 Doğal Afet Yardımı</label><select id="afet"><option value="0">Yok</option><option value="2488.15">Var</option></select></div>
   </div>
 
   <div class="section-title">🧾 5. BÖLÜM: VERGİ VE ÖZEL DURUM BİLGİLERİ</div>
   <div class="grid-container">
-    <div><label>♿ Engellilik İndirimi Seçiniz</label>
-      <select id="engelli">
+    <div><label class="red-label">♿ Engellilik İndirimi Seçiniz</label>
+      <select id="engelli" class="period-select">
         <option value="0">Yok</option>
         <option value="12000">1. Derece</option>
         <option value="7000">2. Derece</option>
@@ -741,7 +741,7 @@ body:has(.login-shell){padding:0;background:linear-gradient(145deg,#e8f0eb 0%,#f
       </select>
     </div>
     <div><label>🎖️ Gazi, Şehit Yakını, Terör Mağduru</label><select id="gazi"><option value="0">Hayır</option><option value="1">Evet</option></select></div>
-    <div><label>🩺 Özel Sağlık Sigortası (Ödenen Tutar)</label><input type="number" id="oss" value="0"></div>
+    <div><label>🩺 Özel Sağlık Sigortası (Ödenen tutarı giriniz)</label><input type="number" id="oss" value="0"></div>
   </div>
 
   <div style="text-align: right; margin-top: 5px;">
