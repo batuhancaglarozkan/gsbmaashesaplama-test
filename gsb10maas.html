@@ -686,15 +686,9 @@ body:has(.login-shell){padding:0;background:linear-gradient(145deg,#e8f0eb 0%,#f
     <div class="period-field"><label class="red-label">👤 Kadro / Unvan Seçiniz*</label><select id="kadro" onchange="kadroGuncelle(); this.classList.add('field-selected')" class="required-field period-select"><option value="">👤 Kadro / unvan seçiniz</option><option value="Temizlik Personeli">Temizlik Personeli</option><option value="Antrenör">Antrenör</option><option value="Yüzme Antrenörü">Yüzme Antrenörü</option><option value="Gençlik Lideri">Gençlik Lideri</option><option value="Özel Güvenlik Görevlisi 8 saat çalışan">Özel Güvenlik Görevlisi 8 saat çalışan</option><option value="Özel Güvenlik Görevlisi 12 saat çalışan">Özel Güvenlik Görevlisi 12 saat çalışan</option><option value="Bakım-Onarım / Teknisyen">Bakım-Onarım / Teknisyen</option><option value="Bilgi İşlem Personeli">Bilgi İşlem Personeli</option><option value="Elektrik Tesisatçısı">Elektrik Tesisatçısı</option><option value="Elektrik Teknisyeni / Elektrik Teknikeri">Elektrik Teknisyeni / Elektrik Teknikeri</option><option value="Havuz Suyu Operatörü">Havuz Suyu Operatörü</option><option value="İklimlendirme/Kaloriferci 8 saat çalışan">İklimlendirme/Kaloriferci 8 saat çalışan</option><option value="İklimlendirme/Kaloriferci 12 saat çalışan">İklimlendirme/Kaloriferci 12 saat çalışan</option><option value="Makine Teknikeri">Makine Teknikeri</option><option value="Teknisyen Yardımcısı">Teknisyen Yardımcısı</option><option value="Aşçı">Aşçı</option><option value="Büro Personeli">Büro Personeli</option><option value="Büro Personeli (Görevlendirme)">Büro Personeli (Görevlendirme)</option><option value="Cankurtaran">Cankurtaran</option><option value="Muhasebeci">Muhasebeci</option><option value="Resepsiyonist">Resepsiyonist</option><option value="Sağlık Personeli">Sağlık Personeli</option><option value="Sekreter">Sekreter</option><option value="Şoför 8 saat çalışan">Şoför 8 saat çalışan</option><option value="Şoför 12 saat çalışan">Şoför 12 saat çalışan</option></select></div>
     <div class="period-field"><label class="red-label">📅 Maaş Dönemini Seçiniz*</label><select id="donem" onchange="donemGuncelle(this.value); this.classList.add('field-selected')" class="required-field period-select"><option value="">📅 Maaş dönemi seçiniz</option><optgroup label="2026 Dönemleri"><option value="30">✓ 14 Ekim 2026 · 30 gün</option><option value="31">✓ 14 Kasım 2026 · 31 gün</option><option value="30">14 Aralık 2026 · 30 gün</option></optgroup><optgroup label="2027 · Zamsız Dönemler"><option value="31">14 Ocak 2027 · 31 gün · Zamsız</option><option value="31">14 Şubat 2027 · 31 gün · Zamsız</option><option value="28">14 Mart 2027 · 28 gün · Zamsız</option></optgroup></select><input type="hidden" id="gun"></div>
     <div><label>📊 Gelir Vergisi Dilimi</label><select id="vergiOrani"><option value="0.71491" data-val="0.15">1. Dilim (%15)</option><option value="0.67241" data-val="0.20">2. Dilim (%20)</option><option value="0.61291" data-val="0.27">3. Dilim (%27)</option><option value="0.54491" data-val="0.35">4. Dilim (%35)</option></select><div class="fiili-help">ⓘ Vergi dilimi, seçtiğiniz maaş dönemine göre sistem tarafından otomatik belirlenir. İhtiyaç hâlinde bu seçimi manuel olarak değiştirebilirsiniz.</div></div>
-  </div>
-
-  <div class="section-title">🎯 2. BÖLÜM: YAN HAKLAR VE FİİLİ ÇALIŞMA</div>
-  <div class="grid-container">
+    <div class="period-field"><label class="red-label">📍 Çalıştığınız İli Seçiniz*</label><select id="sehir" class="required-field period-select" onchange="sehirGuncelle(this.value); this.classList.add('field-selected')"><option value="">📍 İl seçiniz</option><option value="Adana" data-buyuksehir="1">Adana · Büyükşehir</option><option value="Adıyaman" data-buyuksehir="0">Adıyaman</option><option value="Afyonkarahisar" data-buyuksehir="0">Afyonkarahisar</option><option value="Ağrı" data-buyuksehir="0">Ağrı</option><option value="Aksaray" data-buyuksehir="0">Aksaray</option><option value="Amasya" data-buyuksehir="0">Amasya</option><option value="Ankara" data-buyuksehir="1">Ankara · Büyükşehir</option><option value="Antalya" data-buyuksehir="1">Antalya · Büyükşehir</option><option value="Ardahan" data-buyuksehir="0">Ardahan</option><option value="Artvin" data-buyuksehir="0">Artvin</option><option value="Aydın" data-buyuksehir="1">Aydın · Büyükşehir</option><option value="Balıkesir" data-buyuksehir="1">Balıkesir · Büyükşehir</option><option value="Bartın" data-buyuksehir="0">Bartın</option><option value="Batman" data-buyuksehir="0">Batman</option><option value="Bayburt" data-buyuksehir="0">Bayburt</option><option value="Bilecik" data-buyuksehir="0">Bilecik</option><option value="Bingöl" data-buyuksehir="0">Bingöl</option><option value="Bitlis" data-buyuksehir="0">Bitlis</option><option value="Bolu" data-buyuksehir="0">Bolu</option><option value="Burdur" data-buyuksehir="0">Burdur</option><option value="Bursa" data-buyuksehir="1">Bursa · Büyükşehir</option><option value="Çanakkale" data-buyuksehir="0">Çanakkale</option><option value="Çankırı" data-buyuksehir="0">Çankırı</option><option value="Çorum" data-buyuksehir="0">Çorum</option><option value="Denizli" data-buyuksehir="1">Denizli · Büyükşehir</option><option value="Diyarbakır" data-buyuksehir="1">Diyarbakır · Büyükşehir</option><option value="Düzce" data-buyuksehir="0">Düzce</option><option value="Edirne" data-buyuksehir="0">Edirne</option><option value="Elazığ" data-buyuksehir="0">Elazığ</option><option value="Erzincan" data-buyuksehir="0">Erzincan</option><option value="Erzurum" data-buyuksehir="1">Erzurum · Büyükşehir</option><option value="Eskişehir" data-buyuksehir="1">Eskişehir · Büyükşehir</option><option value="Gaziantep" data-buyuksehir="1">Gaziantep · Büyükşehir</option><option value="Giresun" data-buyuksehir="0">Giresun</option><option value="Gümüşhane" data-buyuksehir="0">Gümüşhane</option><option value="Hakkâri" data-buyuksehir="0">Hakkâri</option><option value="Hatay" data-buyuksehir="1">Hatay · Büyükşehir</option><option value="Iğdır" data-buyuksehir="0">Iğdır</option><option value="Isparta" data-buyuksehir="0">Isparta</option><option value="İstanbul" data-buyuksehir="1">İstanbul · Büyükşehir</option><option value="İzmir" data-buyuksehir="1">İzmir · Büyükşehir</option><option value="Kahramanmaraş" data-buyuksehir="1">Kahramanmaraş · Büyükşehir</option><option value="Karabük" data-buyuksehir="0">Karabük</option><option value="Karaman" data-buyuksehir="0">Karaman</option><option value="Kars" data-buyuksehir="0">Kars</option><option value="Kastamonu" data-buyuksehir="0">Kastamonu</option><option value="Kayseri" data-buyuksehir="1">Kayseri · Büyükşehir</option><option value="Kırıkkale" data-buyuksehir="0">Kırıkkale</option><option value="Kırklareli" data-buyuksehir="0">Kırklareli</option><option value="Kırşehir" data-buyuksehir="0">Kırşehir</option><option value="Kilis" data-buyuksehir="0">Kilis</option><option value="Kocaeli" data-buyuksehir="1">Kocaeli · Büyükşehir</option><option value="Konya" data-buyuksehir="1">Konya · Büyükşehir</option><option value="Kütahya" data-buyuksehir="0">Kütahya</option><option value="Malatya" data-buyuksehir="1">Malatya · Büyükşehir</option><option value="Manisa" data-buyuksehir="1">Manisa · Büyükşehir</option><option value="Mardin" data-buyuksehir="1">Mardin · Büyükşehir</option><option value="Mersin" data-buyuksehir="1">Mersin · Büyükşehir</option><option value="Muğla" data-buyuksehir="1">Muğla · Büyükşehir</option><option value="Muş" data-buyuksehir="0">Muş</option><option value="Nevşehir" data-buyuksehir="0">Nevşehir</option><option value="Niğde" data-buyuksehir="0">Niğde</option><option value="Ordu" data-buyuksehir="1">Ordu · Büyükşehir</option><option value="Osmaniye" data-buyuksehir="0">Osmaniye</option><option value="Rize" data-buyuksehir="0">Rize</option><option value="Sakarya" data-buyuksehir="1">Sakarya · Büyükşehir</option><option value="Samsun" data-buyuksehir="1">Samsun · Büyükşehir</option><option value="Siirt" data-buyuksehir="0">Siirt</option><option value="Sinop" data-buyuksehir="0">Sinop</option><option value="Sivas" data-buyuksehir="0">Sivas</option><option value="Şanlıurfa" data-buyuksehir="1">Şanlıurfa · Büyükşehir</option><option value="Şırnak" data-buyuksehir="0">Şırnak</option><option value="Tekirdağ" data-buyuksehir="1">Tekirdağ · Büyükşehir</option><option value="Tokat" data-buyuksehir="0">Tokat</option><option value="Trabzon" data-buyuksehir="1">Trabzon · Büyükşehir</option><option value="Tunceli" data-buyuksehir="0">Tunceli</option><option value="Uşak" data-buyuksehir="0">Uşak</option><option value="Van" data-buyuksehir="1">Van · Büyükşehir</option><option value="Yalova" data-buyuksehir="0">Yalova</option><option value="Yozgat" data-buyuksehir="0">Yozgat</option><option value="Zonguldak" data-buyuksehir="0">Zonguldak</option></select><input type="hidden" id="yol" value="0"></div>
     <div class="fiili-field"><label>📆 Fiilî Çalışma Gün Sayısı Giriniz (İşe gidilen gün sayısı)</label><input type="number" id="fiili" value="22" oninput="yogurtOtomatikGuncelle()"><div class="fiili-help">ⓘ Ek tatil çalışmalarını fiilî gün sayısına ekleyiniz. Yıllık izin, rapor ve benzeri çalışılmayan günleri ise bu sayıdan düşürünüz.</div></div>
     <div><label>🗓️ Hizmet Yılı Giriniz (696 Sayılı KHK için 8 seçilir)</label><input type="number" id="hizmet" value="8"></div>
-    
-    <div><label>🚌 Yol Ücreti Seçiniz (Net)</label><select id="yol"><option value="5208.05">Büyükşehir Yol Ücreti</option><option value="3472.03">Diğer Şehirler Yol Ücreti</option><option value="0">Yok</option></select></div>
-    
     
     <div><label>🥛 Yoğurt Yardımı Ücreti (Gün)</label><input type="number" id="yogurt" value="0"></div>
 <div id="ikinciYemekDiv">
@@ -705,9 +699,7 @@ body:has(.login-shell){padding:0;background:linear-gradient(145deg,#e8f0eb 0%,#f
         </div>
         <span class="sub-label">İkinci yemek ücreti normalde 8 saat çalışan ancak fazla mesai ile günlük çalışmasını 12 saate tamamlayanlara ödenmektedir.</span>
     </div>
-</div>
-
-  <div class="section-title">⏱️ 3. BÖLÜM: MESAİ VE EK GELİRLER</div>
+  </div><div class="section-title">⏱️ 3. BÖLÜM: MESAİ VE EK GELİRLER</div>
   <div class="grid-container">
     <div id="fazlaMesaiDiv"><label>⏱️ Fazla Çalışma veya Akdi Tatil Çalışması Giriniz (Saat)</label><input type="number" id="fazla" value="0"></div>
     <div><label>🌙 Gece Çalışması Giriniz (Saat)</label><input type="number" id="gece" value="0"></div>
@@ -801,6 +793,11 @@ function dilekceyeGit(link) {
 })();
 /* ------------------------------------------ */
 
+function sehirGuncelle(sehir){
+  const buyuksehirler=["Adana","Ankara","Antalya","Aydın","Balıkesir","Bursa","Denizli","Diyarbakır","Erzurum","Eskişehir","Gaziantep","Hatay","İstanbul","İzmir","Kahramanmaraş","Kayseri","Kocaeli","Konya","Malatya","Manisa","Mardin","Mersin","Muğla","Ordu","Sakarya","Samsun","Şanlıurfa","Tekirdağ","Trabzon","Van"];
+  const yol=document.getElementById("yol");
+  if(yol) yol.value=buyuksehirler.includes(sehir)?"5208.05":"3472.03";
+}
 function donemGuncelle(val) {
     document.getElementById("gun").value = val;
     let k = document.getElementById("kadro").value;
@@ -945,12 +942,12 @@ function yogurtOtomatikGuncelle() {
 }
 function hesapla(){
   const wizardRoot = document.getElementById("icerik");
-  if (wizardRoot && wizardRoot.dataset.wizardReady === "1" && wizardRoot.dataset.wizardStep !== "4") {
-    alert("Maaş hesaplaması yapabilmek için lütfen beş adımın tamamını bitiriniz.");
+  if (wizardRoot && wizardRoot.dataset.wizardReady === "1" && wizardRoot.dataset.wizardStep !== "3") {
+    alert("Maaş hesaplaması yapabilmek için lütfen dört adımın tamamını bitiriniz.");
     return;
   }
-  if(!document.getElementById("kadro").value || !document.getElementById("donem").value){
-    alert("Lütfen kadro/unvan ve maaş dönemini eksiksiz seçiniz!"); 
+  if(!document.getElementById("kadro").value || !document.getElementById("donem").value || !document.getElementById("sehir").value){
+    alert("Lütfen kadro/unvan, maaş dönemi ve çalıştığınız ili eksiksiz seçiniz!"); 
     return;
 }
   let vKat = parseFloat(document.getElementById("vergiOrani").value);
@@ -1143,6 +1140,10 @@ function yenidenHesapla(){
   const donemSelect=document.getElementById("donem");
   if(kadroSelect){kadroSelect.selectedIndex=0;kadroSelect.classList.remove("field-selected");}
   if(donemSelect){donemSelect.selectedIndex=0;donemSelect.classList.remove("field-selected");}
+  const sehirSelect=document.getElementById("sehir");
+  if(sehirSelect){sehirSelect.selectedIndex=0;sehirSelect.classList.remove("field-selected");}
+  const yolInput=document.getElementById("yol");
+  if(yolInput) yolInput.value="0";
   const gunInput=document.getElementById("gun");
   if(gunInput) gunInput.value="";
   if(root && typeof root._goToStep==="function") root._goToStep(0);
@@ -1151,13 +1152,13 @@ function yenidenHesapla(){
 </script>
 <script>
 
-/* Beş adımlı görünüm: mevcut alanlar, kimlikler ve hesaplama fonksiyonları korunur. */
+/* Dört adımlı görünüm: mevcut hesaplama kimlikleri ve fonksiyonları korunur. */
 (function(){
  function initSalaryWizard(){
   const root=document.getElementById("icerik");
   if(!root || root.dataset.wizardReady==="1") return;
   const titles=Array.from(root.querySelectorAll(".section-title"));
-  if(titles.length!==5){
+  if(titles.length!==4){
    console.error("Maaş hesaplama adımları başlatılamadı. Bölüm sayısı:",titles.length);
    return;
   }
@@ -1176,12 +1177,12 @@ function yenidenHesapla(){
    panel.append(title,fields);
    steps.push(panel);
   }
-  // Hesaplama alanını doğrudan bulup 5. adıma taşı: HTML'deki ara sarmalayıcıya bağımlı kalma.
+  // Hesaplama alanını doğrudan bulup son adıma taşı.
   const calcButton=root.querySelector('button[onclick="hesapla()"]');
   if(calcButton){
    const action=calcButton.parentElement;
    action.classList.add("digital-calc-action");
-   steps[4].appendChild(action);
+   steps[3].appendChild(action);
    let detailButton=root.querySelector('button[onclick="detayGoster()"]');
    if(!detailButton){
     detailButton=document.createElement("button");
@@ -1198,23 +1199,23 @@ function yenidenHesapla(){
   }
   const wizard=document.createElement("div");
   wizard.className="salary-wizard";
-  wizard.innerHTML='<div class="wizard-progress"><div class="wizard-progress-copy"><strong>MAAŞ HESAPLAMA ADIMLARI</strong><span id="wizardStepName">TEMEL BİLGİLER</span></div><span class="wizard-progress-count" id="wizardStepCount">1 / 5</span></div><div class="wizard-track"><span></span><span></span><span></span><span></span><span></span></div><div class="wizard-panels"></div><div class="wizard-navigation"><button type="button" class="wizard-prev" id="wizardPrev" hidden>← Geri</button><span class="wizard-step-hint" id="wizardHint">İlk adım</span><button type="button" class="wizard-next" id="wizardNext">Devam Et →</button></div>';
+  wizard.innerHTML='<div class="wizard-progress"><div class="wizard-progress-copy"><strong>MAAŞ HESAPLAMA ADIMLARI</strong><span id="wizardStepName">TEMEL BİLGİLER</span></div><span class="wizard-progress-count" id="wizardStepCount">1 / 4</span></div><div class="wizard-track"><span></span><span></span><span></span><span></span></div><div class="wizard-panels"></div><div class="wizard-navigation"><button type="button" class="wizard-prev" id="wizardPrev" hidden>← Geri</button><span class="wizard-step-hint" id="wizardHint">İlk adım</span><button type="button" class="wizard-next" id="wizardNext">Devam Et →</button></div>';
   const first=steps[0];
   first.parentNode.insertBefore(wizard,first);
   const panels=wizard.querySelector(".wizard-panels");
   steps.forEach(step=>panels.appendChild(step));
-  const names=["TEMEL BİLGİLER","Yan Haklar","Mesai ve Ek Gelirler","Yardım ve Tazminatlar","Vergi ve Özel Durum Bilgileri"];
+  const names=["TEMEL BİLGİLER","MESAİ VE EK GELİRLER","YARDIM VE TAZMİNATLAR","VERGİ VE ÖZEL DURUM BİLGİLERİ"];
   let current=0;
   function render(){
    root.dataset.wizardStep=String(current);
    steps.forEach((step,i)=>{step.classList.toggle("is-active",i===current);step.setAttribute("aria-hidden",i===current?"false":"true");});
    wizard.querySelectorAll(".wizard-track span").forEach((bar,i)=>bar.classList.toggle("done",i<=current));
    wizard.querySelector("#wizardStepName").textContent=names[current];
-   wizard.querySelector("#wizardStepCount").textContent=(current+1)+" / 5";
+   wizard.querySelector("#wizardStepCount").textContent=(current+1)+" / 4";
    wizard.querySelector("#wizardPrev").hidden=current===0;
-   wizard.querySelector("#wizardNext").hidden=current===4;
-   wizard.querySelector("#wizardHint").textContent=current===4?"":(current+1)+". adımdan sonra "+(4-current)+" adım kalıyor";
-   wizard.querySelector("#wizardHint").hidden=current===4;
+   wizard.querySelector("#wizardNext").hidden=current===3;
+   wizard.querySelector("#wizardHint").textContent=current===3?"":(current+1)+". adımdan sonra "+(3-current)+" adım kalıyor";
+   wizard.querySelector("#wizardHint").hidden=current===3;
   }
   wizard.querySelector("#wizardPrev").addEventListener("click",function(){
    if(current>0){current--;render();wizard.scrollIntoView({behavior:"smooth",block:"start"});}
@@ -1224,11 +1225,13 @@ function yenidenHesapla(){
     const kadro=document.getElementById("kadro"),donem=document.getElementById("donem");
     if(!kadro.value){alert("Lütfen kadro/unvan seçiniz.");kadro.focus();return;}
     if(!donem.value){alert("Lütfen maaş dönemi seçiniz.");donem.focus();return;}
+    const sehir=document.getElementById("sehir");
+    if(!sehir.value){alert("Lütfen çalıştığınız ili seçiniz.");sehir.focus();return;}
    }
-   if(current<4){current++;render();wizard.scrollIntoView({behavior:"smooth",block:"start"});}
+   if(current<3){current++;render();wizard.scrollIntoView({behavior:"smooth",block:"start"});}
   });
   root._goToStep=function(index){
-   current=Math.max(0,Math.min(4,Number(index)||0));
+   current=Math.max(0,Math.min(3,Number(index)||0));
    render();
    wizard.scrollIntoView({behavior:"smooth",block:"start"});
   };
