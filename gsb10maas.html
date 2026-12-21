@@ -1108,7 +1108,8 @@ function tabloCiz(){
         <span>${d.tutar.toLocaleString('tr-TR', {minimumFractionDigits: 2, maximumFractionDigits: 2})} TL</span>
     </div>`;
   });
-  html += `<div class="tax-adjustment-note">Gelir Vergisi ve Damga Vergisi indirimi tutarları, 2027 yılı asgari ücretine göre yeniden belirlenecektir. Mevcut tutarlar sabit değildir.</div>`;\n  let toplamTutar = window.detayData.reduce((acc, curr) => acc + curr.tutar, 0);
+  html += `<div class="tax-adjustment-note">Gelir Vergisi ve Damga Vergisi indirimi tutarları, 2027 yılı asgari ücretine göre yeniden belirlenecektir. Mevcut tutarlar sabit değildir.</div>`;
+  let toplamTutar = window.detayData.reduce((acc, curr) => acc + curr.tutar, 0);
   html += `<div class="receipt-row receipt-total">
         <span>NET ÖDENECEK MAAŞ</span>
         <span>${toplamTutar.toLocaleString('tr-TR', {minimumFractionDigits: 2, maximumFractionDigits: 2})} TL</span>
