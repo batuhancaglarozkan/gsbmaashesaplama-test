@@ -639,7 +639,9 @@ body:has(.login-shell){padding:0;background:linear-gradient(145deg,#e8f0eb 0%,#f
 }
 
 .tax-adjustment-note{margin:8px 0 12px;padding:5px 8px;color:#b34b4b;font-size:10px;font-weight:600;line-height:1.35;text-align:left;background:rgba(179,75,75,.045);border-left:2px solid #c96b6b;border-radius:3px}
-\n.minimum-wage-highlight{margin:16px 0 18px;padding:12px 14px;border:1px solid #f0caca;border-left:3px solid #c94b4b;border-radius:12px;background:linear-gradient(135deg,#fff8f8,#fff);text-align:left}.minimum-wage-heading{margin-bottom:8px;color:#b43e3e;font-size:10px;font-weight:800;letter-spacing:.08em}.minimum-wage-values{display:grid;grid-template-columns:1fr 1fr;gap:12px}.minimum-wage-values div{display:flex;flex-direction:column;gap:3px}.minimum-wage-values span{color:#777;font-size:10px;font-weight:600}.minimum-wage-values strong{color:#a83232;font-size:17px;font-weight:850;white-space:nowrap}\n</style>
+
+.minimum-wage-highlight{margin:16px 0 18px;padding:12px 14px;border:1px solid #f0caca;border-left:3px solid #c94b4b;border-radius:12px;background:linear-gradient(135deg,#fff8f8,#fff);text-align:left}.minimum-wage-heading{margin-bottom:8px;color:#b43e3e;font-size:10px;font-weight:800;letter-spacing:.08em}.minimum-wage-values{display:grid;grid-template-columns:1fr 1fr;gap:12px}.minimum-wage-values div{display:flex;flex-direction:column;gap:3px}.minimum-wage-values span{color:#777;font-size:10px;font-weight:600}.minimum-wage-values strong{color:#a83232;font-size:17px;font-weight:850;white-space:nowrap}
+</style>
             </div>
     </div>
 </div>
@@ -1074,7 +1076,12 @@ if(donemText.includes("14 Mayıs")) {
       gvIndirim = 5615.10;
   }
 
-  // 2027 ve sonraki dönemlerde asgari ücret vergi istisnaları sabit tutarlardır.\n  if (/2027|2028|2029|2030/.test(donemText)) {\n      gvIndirim = 5478.17;\n      dvIndirim = 326.11;\n  }\n\n  ekle("Gelir Vergisi İndirimi", gvIndirim, tediyeNotuText);
+  // 2027 ve sonraki dönemlerde asgari ücret vergi istisnaları sabit tutarlardır.
+  if (/2027|2028|2029|2030/.test(donemText)) {
+      gvIndirim = 5478.17;
+      dvIndirim = 326.11;
+  }
+\n  ekle("Gelir Vergisi İndirimi", gvIndirim, tediyeNotuText);
   ekle("Damga Vergisi İndirimi", dvIndirim, tediyeNotuText);
   let brutAidat = bYev * 0.65;
   let netAidat = (brutAidat - (brutAidat * vYuzde)) * -1;
