@@ -1081,7 +1081,8 @@ if(donemText.includes("14 Mayıs")) {
       gvIndirim = 5478.17;
       dvIndirim = 326.11;
   }
-\n  ekle("Gelir Vergisi İndirimi", gvIndirim, tediyeNotuText);
+
+  ekle("Gelir Vergisi İndirimi", gvIndirim, tediyeNotuText);
   ekle("Damga Vergisi İndirimi", dvIndirim, tediyeNotuText);
   let brutAidat = bYev * 0.65;
   let netAidat = (brutAidat - (brutAidat * vYuzde)) * -1;
