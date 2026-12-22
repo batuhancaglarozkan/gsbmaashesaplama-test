@@ -639,7 +639,7 @@ body:has(.login-shell){padding:0;background:linear-gradient(145deg,#e8f0eb 0%,#f
 }
 
 .tax-adjustment-note{margin:8px 0 12px;padding:5px 8px;color:#b34b4b;font-size:10px;font-weight:600;line-height:1.35;text-align:left;background:rgba(179,75,75,.045);border-left:2px solid #c96b6b;border-radius:3px}
-</style>
+\n.minimum-wage-highlight{margin:16px 0 18px;padding:12px 14px;border:1px solid #f0caca;border-left:3px solid #c94b4b;border-radius:12px;background:linear-gradient(135deg,#fff8f8,#fff);text-align:left}.minimum-wage-heading{margin-bottom:8px;color:#b43e3e;font-size:10px;font-weight:800;letter-spacing:.08em}.minimum-wage-values{display:grid;grid-template-columns:1fr 1fr;gap:12px}.minimum-wage-values div{display:flex;flex-direction:column;gap:3px}.minimum-wage-values span{color:#777;font-size:10px;font-weight:600}.minimum-wage-values strong{color:#a83232;font-size:17px;font-weight:850;white-space:nowrap}\n</style>
             </div>
     </div>
 </div>
@@ -647,6 +647,13 @@ body:has(.login-shell){padding:0;background:linear-gradient(145deg,#e8f0eb 0%,#f
 <main class="login-card">
 <div class="login-brand"><img src="https://i.ibb.co/7t7zNQq2/koop-i-gri-arka-planl-logo.png" alt="Koop-İş Sendikası" class="login-logo"><div class="login-wordmark">KOOP-İŞ</div><div class="login-ribbon">D İ J İ T A L</div><div class="login-subtitle">GSB · 10 Nolu İşkolu</div></div>
 <div class="login-welcome"><span class="login-kicker">ÜYELERE ÖZEL ERİŞİM</span><h1>Hoş geldiniz</h1><p>Devam etmek için ortak erişim şifresini giriniz.</p></div>
+<div class="minimum-wage-highlight">
+  <div class="minimum-wage-heading">2027 YILI ASGARİ ÜCRET</div>
+  <div class="minimum-wage-values">
+    <div><span>Brüt</span><strong>42.966 ₺</strong></div>
+    <div><span>Net</span><strong>36.521,10 ₺</strong></div>
+  </div>
+</div>
 <form class="login-form" onsubmit="event.preventDefault(); kontrol();"><label for="sifre">Erişim şifresi</label><div class="password-wrap"><span class="password-icon"><i class="fas fa-lock"></i></span><input type="password" id="sifre" placeholder="Şifrenizi giriniz" autocomplete="current-password"><button type="button" class="password-toggle" onclick="sifreyiGoster()" aria-label="Şifreyi göster veya gizle"><i id="sifreIkon" class="fas fa-eye"></i></button></div><button type="submit" class="login-submit"><span>Giriş yap</span><i class="fas fa-arrow-right"></i></button><p id="login-error" class="login-error" role="alert" aria-live="polite"></p></form>
 <div class="login-tools"><a href="https://drive.google.com/file/d/1HRuJR0-9wwMaoTG_DuUsf2Pp2vMaCow8/view" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i><span><strong>Güncel Toplu İş Sözleşmesi</strong><small>10 Nolu İşkolu</small></span><i class="fas fa-arrow-up-right-from-square tool-arrow"></i></a>
 <div class="petition-tool"><label for="dilekceListesi">Matbu dilekçe örnekleri</label><select id="dilekceListesi" onchange="dilekceyeGit(this.value)"><option value="">Bir dilekçe seçiniz</option>
@@ -1067,7 +1074,7 @@ if(donemText.includes("14 Mayıs")) {
       gvIndirim = 5615.10;
   }
 
-  ekle("Gelir Vergisi İndirimi", gvIndirim, tediyeNotuText);
+  // 2027 ve sonraki dönemlerde asgari ücret vergi istisnaları sabit tutarlardır.\n  if (/2027|2028|2029|2030/.test(donemText)) {\n      gvIndirim = 5478.17;\n      dvIndirim = 326.11;\n  }\n\n  ekle("Gelir Vergisi İndirimi", gvIndirim, tediyeNotuText);
   ekle("Damga Vergisi İndirimi", dvIndirim, tediyeNotuText);
   let brutAidat = bYev * 0.65;
   let netAidat = (brutAidat - (brutAidat * vYuzde)) * -1;
