@@ -964,7 +964,7 @@ function hesapla(){
   let hizmetYili = parseInt(document.getElementById("hizmet").value);
   let donemText = document.getElementById("donem").options[document.getElementById("donem").selectedIndex].text;
   if (donemText.includes("14 Şubat 2027")) {
-    alert("14 Şubat 2027 maaşınız zamlı ücret üzerinden hesaplanmaktadır. Ancak Ocak ayında ödenecek tediyeye uygulanacak gelir ve damga vergisi istisnası tutarları, bu maaş dönemindeki istisnalardan mahsup edilecektir. Bu nedenle net maaşınız beklediğinizden düşük görünebilir. Bu durum zam uygulanmadığı anlamına gelmez.");
+    alert("UYARI!\n\nŞu anda 14 Şubat 2027 maaşınızı hesaplamaktasınız. Ocak ayında ödenecek tediyeye uygulanacak gelir ve damga vergisi istisnası tutarları, bu maaş dönemindeki istisnalardan mahsup edilecektir.\n\nHesapladığınız bu maaş tutarından henüz tediye mahsubu yapılmamıştır. Bilgilerinize.");
   }
   let kadroSecimi = document.getElementById("kadro").value;
   
