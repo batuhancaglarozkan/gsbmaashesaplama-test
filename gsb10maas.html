@@ -14,7 +14,12 @@
 <meta name="theme-color" content="#1f7a4f">
 <script>
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('sw.js');
+    navigator.serviceWorker.addEventListener('controllerchange', () => window.location.reload());
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js?v=5', { updateViaCache: 'none' })
+        .then(registration => registration.update())
+        .catch(error => console.warn('Güncelleme kontrolü yapılamadı:', error));
+    });
   }
 </script>	
 <meta charset="UTF-8">
@@ -700,6 +705,7 @@ body:has(.login-shell){padding:0;background:linear-gradient(145deg,#e8f0eb 0%,#f
     
     
     <div><label>🥛 Yoğurt Yardımı Ücreti (Gün)</label><input type="number" inputmode="decimal" onkeydown="if(['e','E','+','-'].includes(event.key)) event.preventDefault()" id="yogurt" value="0"></div>
+    <div><label>🌙 Gece Çalışması Giriniz (Saat)</label><input type="number" inputmode="decimal" onkeydown="if(['e','E','+','-'].includes(event.key)) event.preventDefault()" id="gece" value="0"></div>
 <div id="ikinciYemekDiv">
         <label>🍽️ 2. Yemek Ücreti</label>
         <button type="button" class="toggle-btn compact-meal-toggle" id="yemekToggle" onclick="toggleYemekInput()">+ İkinci yemek ekle</button>
@@ -713,7 +719,6 @@ body:has(.login-shell){padding:0;background:linear-gradient(145deg,#e8f0eb 0%,#f
   <div class="section-title">⏱️ 3. BÖLÜM: MESAİ VE EK GELİRLER</div>
   <div class="grid-container">
     <div id="fazlaMesaiDiv"><label>⏱️ Fazla Çalışma veya Akdi Tatil Çalışması Giriniz (Saat)</label><input type="number" inputmode="decimal" onkeydown="if(['e','E','+','-'].includes(event.key)) event.preventDefault()" id="fazla" value="0"></div>
-    <div><label>🌙 Gece Çalışması Giriniz (Saat)</label><input type="number" inputmode="decimal" onkeydown="if(['e','E','+','-'].includes(event.key)) event.preventDefault()" id="gece" value="0"></div>
     <div><label>🇹🇷 Ulusal Bayram/Genel Tatil Çalışması Giriniz (Gün)</label><input type="number" inputmode="decimal" onkeydown="if(['e','E','+','-'].includes(event.key)) event.preventDefault()" id="ubgt" value="0"></div>
     <div><label>🗓️ Akdi Tatil / Hafta Tatili Çalışması Giriniz (Gün)</label><input type="number" inputmode="decimal" onkeydown="if(['e','E','+','-'].includes(event.key)) event.preventDefault()" id="akdi" value="0"><div class="fiili-help akdi-help">ⓘ Münavebeli çalışanlarda akdi tatil ve hafta tatili günleri cumartesi-pazar dışındaki günlere denk gelebilir.</div></div>
   </div>
@@ -893,6 +898,19 @@ function robotuBaslat() {
 }
 function sifreyiGoster(){const alan=document.getElementById("sifre");const ikon=document.getElementById("sifreIkon");const acik=alan.type==="password";alan.type=acik?"text":"password";ikon.className=acik?"fas fa-eye-slash":"fas fa-eye";}
 function kontrol(){const alan=document.getElementById("sifre");const hata=document.getElementById("login-error");if(alan.value==="gsbkoopis"){hata.textContent="";document.getElementById("giris").style.display="none";document.getElementById("icerik").style.display="block";window.scrollTo(0,0);}else{hata.textContent="Şifre doğru değil. Lütfen tekrar deneyiniz.";alan.focus();alan.select();}}
+
+/* Sıfır değerli veri giriş alanları, kullanıcı dokunduğunda boş başlasın. */
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll('#icerik input[type="number"]').forEach(function (input) {
+    if (input.id === "fiili" || input.id === "hizmet") return;
+    input.addEventListener("focus", function () {
+      if (this.value === "0") this.value = "";
+    });
+    input.addEventListener("blur", function () {
+      if (this.value.trim() === "") this.value = "0";
+    });
+  });
+});
 
 function kadroGuncelle() {
     let k = document.getElementById("kadro").value;
