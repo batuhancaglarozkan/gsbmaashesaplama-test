@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
+<script>
+  // Ana sayfa bilgilendirmesi onaylanmadan alt sayfalara erişimi engelle.
+  if (sessionStorage.getItem('gsb_index_ack_2027_v1') !== '1') {
+    window.location.replace('./');
+  }
+</script>
+
 	<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-4NKS7TDEH8"></script>
 <script>
@@ -16,7 +23,7 @@
   if ('serviceWorker' in navigator) {
     navigator.serviceWorker.addEventListener('controllerchange', () => window.location.reload());
     window.addEventListener('load', () => {
-      navigator.serviceWorker.register('sw.js?v=5', { updateViaCache: 'none' })
+      navigator.serviceWorker.register('sw.js?v=6', { updateViaCache: 'none' })
         .then(registration => registration.update())
         .catch(error => console.warn('Güncelleme kontrolü yapılamadı:', error));
     });
