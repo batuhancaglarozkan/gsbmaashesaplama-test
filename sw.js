@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gsb-maas-v5';
+const CACHE_NAME = 'gsb-maas-v6';
 const ASSETS = [
   './',
   './index.html'
