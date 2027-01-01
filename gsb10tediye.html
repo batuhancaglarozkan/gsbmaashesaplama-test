@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
+<script>
+  // Ana sayfa bilgilendirmesi onaylanmadan alt sayfalara erişimi engelle.
+  if (sessionStorage.getItem('gsb_index_ack_2027_v1') !== '1') {
+    window.location.replace('./');
+  }
+</script>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#174c3a">
