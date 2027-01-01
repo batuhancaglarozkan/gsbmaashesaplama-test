@@ -1067,10 +1067,20 @@ if(donemText.includes("14 Mayıs")) {
       gvIndirim = 5615.10;
   }
 
-  // 2027 ve sonraki dönemlerde asgari ücret vergi istisnaları sabit tutarlardır.
-  if (/2027|2028|2029|2030/.test(donemText)) {
-      gvIndirim = 5478.17;
-      dvIndirim = 326.11;
+  // 2027 maaş dönemlerinde, seçilen aya ait asgari ücret vergi istisnası uygulanır.
+  if (donemText.includes("2027")) {
+      if (donemText.includes("14 Temmuz")) {
+          gvIndirim = 6260.55;
+          dvIndirim = 326.11;
+      } else if (donemText.includes("14 Ağustos") || donemText.includes("14 Eylül") ||
+                 donemText.includes("14 Ekim") || donemText.includes("14 Kasım") ||
+                 donemText.includes("14 Aralık")) {
+          gvIndirim = 7304.22;
+          dvIndirim = 326.11;
+      } else {
+          gvIndirim = 5478.17;
+          dvIndirim = 326.11;
+      }
   }
 
   ekle("Gelir Vergisi İndirimi", gvIndirim, tediyeNotuText);
