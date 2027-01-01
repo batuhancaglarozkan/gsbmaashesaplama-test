@@ -693,18 +693,18 @@ body:has(.login-shell){padding:0;background:linear-gradient(145deg,#e8f0eb 0%,#f
 
   <div class="section-title">🎯 2. BÖLÜM: YAN HAKLAR VE FİİLİ ÇALIŞMA</div>
   <div class="grid-container">
-    <div class="fiili-field"><label>📆 Fiilî Çalışma Gün Sayısı Giriniz (İşe gidilen gün sayısı)</label><input type="number" id="fiili" value="22" oninput="yogurtOtomatikGuncelle()"><div class="fiili-help">ⓘ Ek tatil çalışmalarını fiilî gün sayısına ekleyiniz. Yıllık izin, rapor ve benzeri çalışılmayan günleri ise bu sayıdan düşürünüz.</div></div>
-    <div><label>🗓️ Hizmet Yılı Giriniz (696 Sayılı KHK için 8 seçilir)</label><input type="number" id="hizmet" value="8"></div>
+    <div class="fiili-field"><label>📆 Fiilî Çalışma Gün Sayısı Giriniz (İşe gidilen gün sayısı)</label><input type="number" inputmode="decimal" onkeydown="if(['e','E','+','-'].includes(event.key)) event.preventDefault()" id="fiili" value="22" oninput="yogurtOtomatikGuncelle()"><div class="fiili-help">ⓘ Ek tatil çalışmalarını fiilî gün sayısına ekleyiniz. Yıllık izin, rapor ve benzeri çalışılmayan günleri ise bu sayıdan düşürünüz.</div></div>
+    <div><label>🗓️ Hizmet Yılı Giriniz (696 Sayılı KHK için 8 seçilir)</label><input type="number" inputmode="decimal" onkeydown="if(['e','E','+','-'].includes(event.key)) event.preventDefault()" id="hizmet" value="8"></div>
     
     <div><label>🚌 Yol Ücreti Seçiniz (Net)</label><select id="yol"><option value="5208.05">Büyükşehir Yol Ücreti</option><option value="3472.03">Diğer Şehirler Yol Ücreti</option><option value="0">Yok</option></select></div>
     
     
-    <div><label>🥛 Yoğurt Yardımı Ücreti (Gün)</label><input type="number" id="yogurt" value="0"></div>
+    <div><label>🥛 Yoğurt Yardımı Ücreti (Gün)</label><input type="number" inputmode="decimal" onkeydown="if(['e','E','+','-'].includes(event.key)) event.preventDefault()" id="yogurt" value="0"></div>
 <div id="ikinciYemekDiv">
         <label>🍽️ 2. Yemek Ücreti</label>
         <button type="button" class="toggle-btn compact-meal-toggle" id="yemekToggle" onclick="toggleYemekInput()">+ İkinci yemek ekle</button>
         <div id="ikinciYemekInputContainer">
-            <input type="number" id="ikinciYemek" value="0" placeholder="Gün sayısı giriniz">
+            <input type="number" inputmode="decimal" onkeydown="if(['e','E','+','-'].includes(event.key)) event.preventDefault()" id="ikinciYemek" value="0" placeholder="Gün sayısı giriniz">
         </div>
         <span class="sub-label">İkinci yemek ücreti normalde 8 saat çalışan ancak fazla mesai ile günlük çalışmasını 12 saate tamamlayanlara ödenmektedir.</span>
     </div>
@@ -712,10 +712,10 @@ body:has(.login-shell){padding:0;background:linear-gradient(145deg,#e8f0eb 0%,#f
 
   <div class="section-title">⏱️ 3. BÖLÜM: MESAİ VE EK GELİRLER</div>
   <div class="grid-container">
-    <div id="fazlaMesaiDiv"><label>⏱️ Fazla Çalışma veya Akdi Tatil Çalışması Giriniz (Saat)</label><input type="number" id="fazla" value="0"></div>
-    <div><label>🌙 Gece Çalışması Giriniz (Saat)</label><input type="number" id="gece" value="0"></div>
-    <div><label>🇹🇷 Ulusal Bayram/Genel Tatil Çalışması Giriniz (Gün)</label><input type="number" id="ubgt" value="0"></div>
-    <div><label>🗓️ Akdi Tatil / Hafta Tatili Çalışması Giriniz (Gün)</label><input type="number" id="akdi" value="0"><div class="fiili-help akdi-help">ⓘ Münavebeli çalışanlarda akdi tatil ve hafta tatili günleri cumartesi-pazar dışındaki günlere denk gelebilir.</div></div>
+    <div id="fazlaMesaiDiv"><label>⏱️ Fazla Çalışma veya Akdi Tatil Çalışması Giriniz (Saat)</label><input type="number" inputmode="decimal" onkeydown="if(['e','E','+','-'].includes(event.key)) event.preventDefault()" id="fazla" value="0"></div>
+    <div><label>🌙 Gece Çalışması Giriniz (Saat)</label><input type="number" inputmode="decimal" onkeydown="if(['e','E','+','-'].includes(event.key)) event.preventDefault()" id="gece" value="0"></div>
+    <div><label>🇹🇷 Ulusal Bayram/Genel Tatil Çalışması Giriniz (Gün)</label><input type="number" inputmode="decimal" onkeydown="if(['e','E','+','-'].includes(event.key)) event.preventDefault()" id="ubgt" value="0"></div>
+    <div><label>🗓️ Akdi Tatil / Hafta Tatili Çalışması Giriniz (Gün)</label><input type="number" inputmode="decimal" onkeydown="if(['e','E','+','-'].includes(event.key)) event.preventDefault()" id="akdi" value="0"><div class="fiili-help akdi-help">ⓘ Münavebeli çalışanlarda akdi tatil ve hafta tatili günleri cumartesi-pazar dışındaki günlere denk gelebilir.</div></div>
   </div>
 
   <div class="section-title">🎁 4. BÖLÜM: YARDIM VE TAZMİNATLAR</div>
@@ -744,7 +744,7 @@ body:has(.login-shell){padding:0;background:linear-gradient(145deg,#e8f0eb 0%,#f
       </select>
     </div>
     <div><label>🎖️ Gazi, Şehit Yakını, Terör Mağduru</label><select id="gazi"><option value="0">Hayır</option><option value="1">Evet</option></select></div>
-    <div><label>🩺 Özel Sağlık Sigortası (Ödenen tutarı giriniz)</label><input type="number" id="oss" value="0"></div>
+    <div><label>🩺 Özel Sağlık Sigortası (Ödenen tutarı giriniz)</label><input type="number" inputmode="decimal" onkeydown="if(['e','E','+','-'].includes(event.key)) event.preventDefault()" id="oss" value="0"></div>
   </div>
 
   <div style="text-align: right; margin-top: 5px;">
